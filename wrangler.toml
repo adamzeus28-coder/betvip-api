@@ -1,0 +1,7 @@
+name = "betvip-tx-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "KV_TX"
+id = "21d6a3dc29084094abf97f470a61acbe"

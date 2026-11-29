@@ -1,0 +1,11 @@
+{
+  "name": "betvip-tx-api",
+  "version": "1.0.0",
+  "main": "server_tx.js",
+  "scripts": {
+    "start": "node server_tx.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
